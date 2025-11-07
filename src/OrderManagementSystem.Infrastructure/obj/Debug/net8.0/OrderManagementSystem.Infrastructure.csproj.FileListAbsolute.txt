@@ -1,0 +1,15 @@
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Infrastructure\bin\Debug\net8.0\OrderManagementSystem.Infrastructure.deps.json
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Infrastructure\bin\Debug\net8.0\OrderManagementSystem.Infrastructure.dll
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Infrastructure\bin\Debug\net8.0\OrderManagementSystem.Infrastructure.pdb
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Infrastructure\bin\Debug\net8.0\OrderManagementSystem.Contracts.dll
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Infrastructure\bin\Debug\net8.0\OrderManagementSystem.Contracts.pdb
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Infrastructure\obj\Debug\net8.0\OrderManagementSystem.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Infrastructure\obj\Debug\net8.0\OrderManagementSystem.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Infrastructure\obj\Debug\net8.0\OrderManagementSystem.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Infrastructure\obj\Debug\net8.0\OrderManagementSystem.Infrastructure.AssemblyInfo.cs
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Infrastructure\obj\Debug\net8.0\OrderManagementSystem.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Infrastructure\obj\Debug\net8.0\OrderMan.401D0E38.Up2Date
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Infrastructure\obj\Debug\net8.0\OrderManagementSystem.Infrastructure.dll
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Infrastructure\obj\Debug\net8.0\refint\OrderManagementSystem.Infrastructure.dll
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Infrastructure\obj\Debug\net8.0\OrderManagementSystem.Infrastructure.pdb
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Infrastructure\obj\Debug\net8.0\ref\OrderManagementSystem.Infrastructure.dll

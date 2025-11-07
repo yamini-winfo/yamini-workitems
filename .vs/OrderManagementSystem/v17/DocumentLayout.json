@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\YaminiKakarla\\Downloads\\BOHPROJ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC6C9F01-8B58-46F2-AE49-B752094AE551}|src\\OrderManagementSystem.WebAPI\\OrderManagementSystem.WebAPI.csproj|c:\\users\\yaminikakarla\\downloads\\bohproj\\src\\ordermanagementsystem.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC6C9F01-8B58-46F2-AE49-B752094AE551}|src\\OrderManagementSystem.WebAPI\\OrderManagementSystem.WebAPI.csproj|solutionrelative:src\\ordermanagementsystem.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\YaminiKakarla\\Downloads\\BOHPROJ\\src\\OrderManagementSystem.WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "src\\OrderManagementSystem.WebAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\YaminiKakarla\\Downloads\\BOHPROJ\\src\\OrderManagementSystem.WebAPI\\Program.cs",
+              "RelativeToolTip": "src\\OrderManagementSystem.WebAPI\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwBsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T06:14:27.467Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

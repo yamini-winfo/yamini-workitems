@@ -1,0 +1,11 @@
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Contracts\bin\Debug\net8.0\OrderManagementSystem.Contracts.deps.json
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Contracts\bin\Debug\net8.0\OrderManagementSystem.Contracts.dll
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Contracts\bin\Debug\net8.0\OrderManagementSystem.Contracts.pdb
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Contracts\obj\Debug\net8.0\OrderManagementSystem.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Contracts\obj\Debug\net8.0\OrderManagementSystem.Contracts.AssemblyInfoInputs.cache
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Contracts\obj\Debug\net8.0\OrderManagementSystem.Contracts.AssemblyInfo.cs
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Contracts\obj\Debug\net8.0\OrderManagementSystem.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Contracts\obj\Debug\net8.0\OrderManagementSystem.Contracts.dll
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Contracts\obj\Debug\net8.0\refint\OrderManagementSystem.Contracts.dll
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Contracts\obj\Debug\net8.0\OrderManagementSystem.Contracts.pdb
+C:\Users\YaminiKakarla\Downloads\BOHPROJ\src\OrderManagementSystem.Contracts\obj\Debug\net8.0\ref\OrderManagementSystem.Contracts.dll

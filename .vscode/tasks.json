@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run WebAPI",
+			"type": "shell",
+			"command": "dotnet run --project src/OrderManagementSystem.WebAPI",
+			"problemMatcher": [
+				"$msCompile"
+			],
+			"group": "build"
+		}
+	]
+}
